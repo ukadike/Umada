@@ -63,7 +63,7 @@ a new entry that says so, rather than silently editing history.
   either a dedicated vector-tracing pass over the source plate or Kemi's call on whether an
   explicitly-labeled approximation is acceptable in the meantime.
 
-### 2026-12-01 — Nago in Place 03: Agege market welcome (design exploration)
+## 2026-12-01 — Nago in Place 03: Agege market welcome (design exploration)
 
 - **Source:** `Nago_AR_Market_Claude_Code_Handoff.md` from Kemi, kept verbatim at
   `10_visuals/nago-in-place-agege-market-03/HANDOFF.md`.
