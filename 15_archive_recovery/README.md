@@ -62,3 +62,20 @@ a new entry that says so, rather than silently editing history.
   precision, this pass stopped at description and left the open question open, pending
   either a dedicated vector-tracing pass over the source plate or Kemi's call on whether an
   explicitly-labeled approximation is acceptable in the meantime.
+
+### 2026-12-01 — Nago in Place 03: Agege market welcome (design exploration)
+
+- **Source:** `Nago_AR_Market_Claude_Code_Handoff.md` from Kemi, kept verbatim at
+  `10_visuals/nago-in-place-agege-market-03/HANDOFF.md`.
+- **What:** An accessible HTML/SVG prototype of a visitor meeting Nago's welcome at the
+  Agege bread market before the blast, with an AR overlay, a mode selector (Written ·
+  Voice · Signed · Context), a content schema, and screenshot exports.
+- **What was deliberately not done:** No Nago word, script, glyph, pronunciation, audio,
+  sign, or signing avatar was created. Every one is a labelled "in development"
+  placeholder with a `null` schema value. Yoruba is recorded as a design influence only,
+  and no Yoruba phrase is displayed. The market is not described as Nago's origin.
+- **AWAITING FRAGMENT:** `Nago_AR_Market_Visualization.html` and
+  `Nago_AR_Market_Illustration.svg` are named in the handoff but were not supplied.
+  The prototype follows the handoff's written art direction only.
+- **Routed to:** `10_visuals/README.md`, `01_canon/OPEN_QUESTIONS.md` items 36–43, and
+  `data/open_questions.json` (`nago_in_place_2026_12_01`).

@@ -178,6 +178,19 @@ smallest of these get asked to Kemi one at a time.
     (confirmed at native 720px width); not recoverable without a higher-resolution source
     export.
 
+## Nago in Place 03: Agege market welcome (added 2026-12-01)
+
+Source: `10_visuals/nago-in-place-agege-market-03/HANDOFF.md`. Prototype is a design exploration, not canon.
+
+36. **Which market is the "Agege bread market"?** The Nago in Place 03 handoff (2026-12-01) sets a welcome at the Agege bread market before the blast. Canon places Agege-bread influence in Friedmandorstrop's bread stop. Same place, or a separate market?
+37. **Which blast?** Does "before the blast" in that scene mean Cape Wipeout (March 19, 2226), or another event?
+38. **Nago welcome vs. core survival signs.** How does a greeting relate to the locked core survival signs (Bread, Water, Safe, ...)? Which function family would it belong to?
+39. **Written Nago before the blast?** Would a pre-blast market carry written Nago at all, or is the written inscription only part of the AR retelling?
+40. **Nago signed form: process.** Who leads the Deaf-led development of Nago's signed form, and how does it relate to the locked Hand Relay modality, including signers with limited hand mobility?
+41. **Nago spoken form: process.** Will Nago's pronunciation get its own phonology, and who records and reviews the first audio?
+42. **The AR frame in canon.** Is the AR view in Nago in Place the Omoluabi device, a real-world companion-app layer, or both?
+43. **The greeting's gloss.** Is English "welcome" the right gloss, or does Nago's greeting carry a different meaning (for example, an offer of bread or safety)?
+
 ## Resolved (kept here for the audit trail)
 
 - ~~Does the full v1 + v1.2 site/section scaffolding already exist in the working

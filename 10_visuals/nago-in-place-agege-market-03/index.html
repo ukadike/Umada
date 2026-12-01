@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nago in Place: Agege Market Welcome — UMADA</title>
+  <meta name="description" content="Design exploration: how a visitor meets Nago's welcome at the Agege bread market before the blast. Every Nago form is shown as in development.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./content.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#welcome-card">Skip to the welcome card</a>
+
+  <header class="site-header">
+    <div class="site-header__top">
+      <p class="site-title"><a href="../../index.html">UMADA</a></p>
+      <p class="site-tagline">A world being remembered.</p>
+    </div>
+  </header>
+
+  <main id="main" class="nip">
+    <section class="nip-intro" aria-labelledby="nip-title">
+      <p class="meta-line">Experience layer · Prototype 03 · Design exploration</p>
+      <h1 id="nip-title">Nago in Place: Agege Market Welcome</h1>
+      <p class="lede">You walk into the bread market before the blast. A welcome is waiting on the awning. Its Nago form is still being made.</p>
+      <p class="nip-notice" role="note">
+        <span class="nip-notice__mark" aria-hidden="true">◌</span>
+        <span><strong>Nothing here is a real Nago word, glyph, sound, or sign.</strong>
+        Nago&rsquo;s greeting, script, pronunciation, and signed form are still in development. Placeholders mark where they will go.</span>
+      </p>
+    </section>
+
+    <div class="nip-layout">
+      <!-- ============ MARKET SCENE + AR OVERLAY ============ -->
+      <figure class="nip-scene" id="scene" aria-labelledby="scene-caption">
+        <div class="nip-toolbar" role="group" aria-label="View settings">
+          <button type="button" class="nip-toggle" id="toggle-overlay" aria-pressed="true">
+            <span class="nip-toggle__label">AR overlay</span>
+            <span class="nip-toggle__state" aria-hidden="true">On</span>
+          </button>
+          <button type="button" class="nip-toggle" id="toggle-contrast" aria-pressed="false">
+            <span class="nip-toggle__label">High contrast</span>
+            <span class="nip-toggle__state" aria-hidden="true">Off</span>
+          </button>
+          <button type="button" class="nip-toggle" id="toggle-motion" aria-pressed="false">
+            <span class="nip-toggle__label">Reduce motion</span>
+            <span class="nip-toggle__state" aria-hidden="true">Off</span>
+          </button>
+        </div>
+
+        <div class="nip-stage" id="stage">
+          <svg class="nip-svg" viewBox="0 0 1200 720" role="img" aria-labelledby="svg-title svg-desc" focusable="false">
+            <title id="svg-title">Agege bread market before the blast, with a design placeholder on the awning</title>
+            <desc id="svg-desc" data-content="scene.description"></desc>
+            <defs>
+              <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#b9cfcc"/>
+                <stop offset=".55" stop-color="#e4dcc4"/>
+                <stop offset="1" stop-color="#f1e4c6"/>
+              </linearGradient>
+              <linearGradient id="g-ground" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d8c296"/>
+                <stop offset="1" stop-color="#bfa575"/>
+              </linearGradient>
+              <linearGradient id="g-light" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff4d6" stop-opacity=".55"/>
+                <stop offset=".6" stop-color="#fff4d6" stop-opacity="0"/>
+              </linearGradient>
+              <pattern id="p-weave" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+                <rect width="22" height="22" fill="#d6bf8f"/>
+                <path d="M0 5.5h22M0 16.5h22" stroke="#c4a873" stroke-width="5"/>
+                <path d="M5.5 0v11M16.5 11v11" stroke="#e5d3a8" stroke-width="5"/>
+              </pattern>
+              <pattern id="p-tray" width="10" height="10" patternUnits="userSpaceOnUse">
+                <rect width="10" height="10" fill="#c7ab74"/>
+                <path d="M0 0l10 10M10 0L0 10" stroke="#a88a52" stroke-width="1.4"/>
+              </pattern>
+              <pattern id="p-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="12" height="12" fill="#f5efe1"/>
+                <path d="M0 0v12" stroke="#1a1a1a" stroke-opacity=".16" stroke-width="2"/>
+              </pattern>
+              <g id="loaf">
+                <rect x="0" y="0" width="58" height="26" rx="10" fill="#c27f42"/>
+                <rect x="4" y="2" width="50" height="9" rx="5" fill="#dba364"/>
+                <path d="M14 4v18M29 4v18M44 4v18" stroke="#a9682f" stroke-width="1.5" opacity=".5"/>
+              </g>
+            </defs>
+
+            <!-- Sky and weather -->
+            <rect width="1200" height="720" fill="url(#g-sky)"/>
+            <g class="nip-clouds" fill="#fbf6ea" opacity=".7">
+              <ellipse cx="180" cy="70" rx="150" ry="22"/>
+              <ellipse cx="290" cy="92" rx="110" ry="16"/>
+              <ellipse cx="1010" cy="58" rx="170" ry="20"/>
+              <ellipse cx="760" cy="102" rx="90" ry="12"/>
+            </g>
+
+            <!-- Sea line and headland, far back -->
+            <rect y="268" width="1200" height="40" fill="#7fa3a0"/>
+            <path d="M0 270 L0 230 C60 222 120 236 170 250 C220 262 260 266 300 270 Z" fill="#5d7a5e"/>
+            <path d="M1200 272 L1200 244 C1150 240 1110 252 1070 262 L1040 272 Z" fill="#6a8566"/>
+
+            <!-- Back row of stalls -->
+            <g class="nip-backrow">
+              <rect x="20" y="250" width="150" height="120" fill="#b98a5d"/>
+              <path d="M10 255 L180 255 L165 222 L25 222 Z" fill="#2f5641"/>
+              <rect x="40" y="290" width="110" height="80" fill="#7d4a2e" opacity=".55"/>
+              <rect x="1035" y="252" width="160" height="118" fill="#c4956a"/>
+              <path d="M1025 258 L1200 258 L1200 224 L1040 224 Z" fill="#a65a36"/>
+              <rect x="1050" y="292" width="130" height="78" fill="#2f5641" opacity=".45"/>
+            </g>
+
+            <!-- Ground and lane -->
+            <path d="M0 370 L1200 370 L1200 720 L0 720 Z" fill="url(#g-ground)"/>
+            <path d="M440 720 L560 370 L660 370 L860 720 Z" fill="#e3d0a6" opacity=".55"/>
+
+            <!-- Poles -->
+            <rect x="214" y="150" width="16" height="488" fill="#5a3a24"/>
+            <rect x="970" y="150" width="16" height="488" fill="#5a3a24"/>
+
+            <!-- Back shelf of the bread stall -->
+            <rect x="250" y="300" width="700" height="210" fill="#2f5641"/>
+            <rect x="270" y="360" width="660" height="8" fill="#1f3a2b"/>
+            <g class="nip-shelf-bread">
+              <use href="#loaf" x="290" y="334"/><use href="#loaf" x="352" y="334"/>
+              <use href="#loaf" x="414" y="334"/><use href="#loaf" x="750" y="334"/>
+              <use href="#loaf" x="812" y="334"/><use href="#loaf" x="868" y="334"/>
+            </g>
+
+            <!-- Vendor behind counter (figure kept deliberately non-specific) -->
+            <g class="nip-figure">
+              <circle cx="832" cy="402" r="26" fill="#6b4029"/>
+              <path d="M786 512 C790 452 806 434 832 434 C858 434 874 452 878 512 Z" fill="#b8923a"/>
+            </g>
+
+            <!-- Main woven awning -->
+            <g class="nip-awning">
+              <path d="M180 150 L1020 150 L1062 256 L138 256 Z" fill="url(#p-weave)"/>
+              <path d="M180 150 L1020 150 L1062 256 L138 256 Z" fill="url(#g-light)"/>
+              <path d="M180 150 L1020 150" stroke="#7d3f24" stroke-width="8"/>
+              <path class="nip-valance" fill="#b0603a" d="M138 252 h924 v14
+                q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0
+                q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0
+                q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0
+                q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 q-21 22 -42 0 Z"/>
+            </g>
+
+            <!-- Counter -->
+            <rect x="262" y="500" width="676" height="16" fill="#7d3f24"/>
+            <rect x="276" y="516" width="648" height="104" fill="#b0603a"/>
+            <path d="M276 548 h648 M276 584 h648" stroke="#93502f" stroke-width="3"/>
+            <!-- Trays and loaves on the counter -->
+            <g class="nip-counter-bread">
+              <rect x="300" y="486" width="200" height="16" rx="4" fill="url(#p-tray)"/>
+              <use href="#loaf" x="310" y="462"/><use href="#loaf" x="372" y="462"/><use href="#loaf" x="434" y="462"/>
+              <use href="#loaf" x="340" y="438"/><use href="#loaf" x="402" y="438"/>
+              <rect x="700" y="486" width="200" height="16" rx="4" fill="url(#p-tray)"/>
+              <use href="#loaf" x="710" y="462"/><use href="#loaf" x="772" y="462"/><use href="#loaf" x="834" y="462"/>
+            </g>
+            <g class="nip-steam" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" opacity=".6">
+              <path d="M372 430 c-10 -14 10 -22 0 -38"/>
+              <path d="M412 428 c-10 -14 10 -22 0 -38"/>
+              <path d="M800 456 c-10 -14 10 -22 0 -38"/>
+            </g>
+
+            <!-- Customer at left of stall -->
+            <g class="nip-figure">
+              <circle cx="150" cy="470" r="28" fill="#5b3622"/>
+              <path d="M100 640 C104 548 120 504 150 504 C180 504 196 548 200 640 Z" fill="#2f5641"/>
+            </g>
+
+            <!-- Person carrying a tray along the lane -->
+            <g class="nip-figure nip-walker">
+              <circle cx="1090" cy="452" r="25" fill="#704430"/>
+              <path d="M1046 640 C1050 540 1064 486 1090 486 C1116 486 1130 540 1134 640 Z" fill="#a65a36"/>
+              <rect x="1036" y="540" width="108" height="14" rx="4" fill="url(#p-tray)"/>
+              <use href="#loaf" x="1046" y="518"/><use href="#loaf" x="1080" y="514" opacity=".95"/>
+            </g>
+
+            <!-- Foreground crate and basket -->
+            <g class="nip-foreground">
+              <rect x="20" y="640" width="150" height="80" fill="#7a5233"/>
+              <path d="M20 666 h150 M20 694 h150" stroke="#5a3a24" stroke-width="4"/>
+              <path d="M980 720 C984 664 1010 650 1060 650 C1110 650 1136 664 1140 720 Z" fill="url(#p-tray)"/>
+            </g>
+
+            <!-- =========== INSCRIPTION PLACEHOLDER (part of the scene) =========== -->
+            <g id="placeholder" class="nip-placeholder">
+              <path d="M520 266 L520 286 M680 266 L680 286" stroke="#3b2717" stroke-width="3"/>
+              <rect x="430" y="284" width="340" height="122" fill="#f5efe1" stroke="#1a1a1a" stroke-width="3"/>
+              <rect x="446" y="312" width="308" height="62" fill="url(#p-hatch)" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="8 6"/>
+              <text x="600" y="304" text-anchor="middle" class="nip-svg-mono nip-svg-strong">DESIGN PLACEHOLDER</text>
+              <text x="600" y="349" text-anchor="middle" class="nip-svg-mono nip-svg-faint">[ space left blank ]</text>
+              <text x="600" y="396" text-anchor="middle" class="nip-svg-mono">Nago greeting · form in development</text>
+            </g>
+
+            <!-- =========== AR OVERLAY (dismissible) =========== -->
+            <g id="ar-layer" class="nip-ar" aria-hidden="true">
+              <!-- double-stroked brackets: ink under, paper over, legible on any ground -->
+              <g class="nip-ar-brackets" fill="none" stroke-linecap="square">
+                <g stroke="#1a1a1a" stroke-width="9">
+                  <path d="M414 300 V270 H444 M756 270 H786 V300 M786 390 V420 H756 M444 420 H414 V390"/>
+                </g>
+                <g stroke="#f5efe1" stroke-width="3.5">
+                  <path d="M414 300 V270 H444 M756 270 H786 V300 M786 390 V420 H756 M444 420 H414 V390"/>
+                </g>
+              </g>
+              <path class="nip-ar-leader" d="M786 270 L812 168" stroke="#1a1a1a" stroke-width="6"/>
+              <path class="nip-ar-leader" d="M786 270 L812 168" stroke="#f5efe1" stroke-width="2"/>
+              <circle cx="786" cy="270" r="7" fill="#f5efe1" stroke="#1a1a1a" stroke-width="3"/>
+              <!-- viewfinder corners at the frame edge -->
+              <g fill="none" stroke="#f5efe1" stroke-width="3" opacity=".9">
+                <path d="M18 54 V18 H54 M1146 18 H1182 V54 M1182 666 V702 H1146 M54 702 H18 V666"/>
+              </g>
+            </g>
+          </svg>
+
+          <!-- AR annotation as real HTML so it stays readable, zoomable, and keyboard-operable -->
+          <div class="nip-annotation" id="ar-annotation" role="group" aria-labelledby="ann-title">
+            <p class="nip-annotation__kicker">AR anchor · market awning</p>
+            <p class="nip-annotation__title" id="ann-title">Design placeholder</p>
+            <p class="nip-annotation__body">Nago greeting · form in development</p>
+            <div class="nip-annotation__actions">
+              <a class="nip-annotation__why" href="#placeholder-reason">Why a placeholder?</a>
+              <button type="button" class="nip-annotation__close" id="ann-close" aria-label="Hide AR overlay">Hide</button>
+            </div>
+          </div>
+          <p class="nip-hud" aria-hidden="true">AR view · prototype</p>
+        </div>
+
+        <figcaption id="scene-caption" class="nip-caption">
+          <span class="nip-caption__lead">Agege bread market, before the blast.</span>
+          The placard on the awning is a design placeholder, not a Nago inscription.
+          <details class="nip-caption__details">
+            <summary>Full scene description</summary>
+            <p data-content="scene.description"></p>
+          </details>
+        </figcaption>
+      </figure>
+
+      <!-- ============ PHRASE CARD + CONTEXT NOTE ============ -->
+      <aside class="nip-panel" aria-labelledby="welcome-title">
+        <section class="nip-card" id="welcome-card" tabindex="-1" aria-labelledby="welcome-title">
+          <p class="nip-card__kicker">Welcome · gloss</p>
+          <h2 id="welcome-title" class="nip-card__title">&ldquo;welcome&rdquo;</h2>
+          <p class="nip-card__sub">Choose how to meet this greeting. Each form is shown as it currently stands.</p>
+
+          <div class="nip-tabs" role="tablist" aria-label="Greeting forms" id="mode-tabs"></div>
+          <div id="mode-panels"></div>
+        </section>
+
+        <section class="nip-note" id="placeholder-reason" tabindex="-1" aria-labelledby="reason-title">
+          <h2 id="reason-title" class="nip-note__title">Why the awning has a placeholder</h2>
+          <p data-content="placeholderReason"></p>
+        </section>
+      </aside>
+    </div>
+
+    <!-- ============ NON-AR EQUIVALENT ============ -->
+    <section class="nip-text" aria-labelledby="text-title">
+      <h2 id="text-title">Text version</h2>
+      <p>Everything the scene and overlay show, in plain text. No AR, sound, or pointer needed.</p>
+      <dl class="nip-text__list" id="text-version"></dl>
+
+      <h3>Where each statement comes from</h3>
+      <div class="nip-table-wrap" role="region" aria-labelledby="sources-caption" tabindex="0">
+        <table class="nip-table">
+          <caption id="sources-caption">Source layers: canon, this scene, design influence, and real-world reference are kept separate.</caption>
+          <thead><tr><th scope="col">Layer</th><th scope="col">Statement</th><th scope="col">Status</th></tr></thead>
+          <tbody id="source-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="nip-footer-meta">Prototype 03 · content model v<span data-content="schemaVersion"></span> · See <a href="./README.md">README</a> for components, schema, keyboard behaviour, and open questions.</p>
+
+    <div class="visually-hidden" aria-live="polite" aria-atomic="true" id="announcer"></div>
+  </main>
+  <noscript><p class="nip-noscript">The interactive card needs JavaScript. The scene description and placeholder reason are in this folder&rsquo;s README.</p></noscript>
+</body>
+</html>
